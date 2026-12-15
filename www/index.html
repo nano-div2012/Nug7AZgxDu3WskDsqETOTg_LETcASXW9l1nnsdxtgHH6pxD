@@ -1,11 +1,96 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
-    <meta http-equiv="Refresh" content="0; url='https://example.com/'" />
-    <script>window.location.replace("https://example.com/");</script>
+  <meta charset="utf-8">
+  <title>TYCOON GAME V6 🗡️⚡</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body style="margin:0;padding:0;background-color:#ffffff;display:flex;justify-content:center;align-items:center;height:100vh;font-family:sans-serif;">
-    Redirecting...
+<body>
+  <div id="lobby">
+    <div class="lobby-orb o1"></div>
+    <div class="lobby-orb o2"></div>
+    <div class="lobby-orb o3"></div>
+
+    <div class="lobby-card v6-card">
+      <div class="lobby-badge">UPDATE V6 🗡️⚡ • MEGA UPDATE • 120 FPS &amp; SHADER FIX</div>
+      <h1>TYCOON GAME V6</h1>
+      <p class="lobby-sub">Mega update 120 FPS lancar, shader aktif penuh, beli slot 18K+ bertingkat, perluasan lahan 100K+ bertingkat, musik &amp; suara lengkap, serta AFK latar belakang hingga 2 tahun.</p>
+      <div id="lobby-stats" class="lobby-stats"></div>
+
+      <div class="lobby-actions">
+        <button class="pri" onclick="worlds()"><span id="i1"></span>MAIN SEKARANG</button>
+        <div class="lobby-row">
+          <button onclick="slotShopUI()"><span id="i5"></span>BELI SLOT (18K+)</button>
+          <button onclick="landShopUI()"><span id="i6"></span>LAHAN (100K+)</button>
+        </div>
+        <div class="lobby-row">
+          <button onclick="skins()"><span id="i2"></span>SKIN &amp; SHADER</button>
+          <button onclick="settings()"><span id="i3"></span>SETTING &amp; MUSIK</button>
+        </div>
+        <div class="lobby-row">
+          <button id="snd-quick" class="ghost" onclick="toggleSoundQuick()"><span id="i4"></span>SUARA: ON</button>
+          <button id="mus-quick" class="ghost" onclick="toggleMusicQuick()"><span id="i7"></span>MUSIK: ON</button>
+        </div>
+      </div>
+      <div class="lobby-hint">120 FPS Auto-Smooth • Mode Landscape • AFK 2 Tahun (otomatis berhenti setelah 2 tahun)</div>
+    </div>
+  </div>
+
+  <div id="game">
+    <canvas id="cv"></canvas>
+    <div id="hud"></div>
+
+    <div id="top">
+      <button id="gt" onclick="tgl()"></button>
+      <div id="bar">
+        <button onclick="goLobby()" id="b0"></button>
+        <button onclick="cmd('/menu')" id="b1"></button>
+        <button onclick="cmd('/generator')" id="b2"></button>
+        <button onclick="cmd('/store')" id="b3"></button>
+        <button onclick="cmd('/pet')" id="b4"></button>
+        <button onclick="cmd('/inv')" id="b5"></button>
+        <button onclick="cmd('/ah')" id="b6"></button>
+        <button onclick="cmd('/top')" id="b7"></button>
+        <button onclick="slotShopUI()" id="b11"></button>
+        <button onclick="landShopUI()" id="b12"></button>
+        <button onclick="tcon()" id="b8"></button>
+        <button onclick="settings()" id="b9"></button>
+        <button onclick="cmd('/char')" id="b10"></button>
+      </div>
+    </div>
+
+    <div id="ev"></div>
+    <div id="hot"></div>
+
+    <div id="ctl">
+      <div id="joy"><div id="knob"></div></div>
+      <div id="cbt">
+        <button id="cj"></button>
+        <button id="ca"></button>
+        <button id="cs"></button>
+        <button id="cc"></button>
+      </div>
+    </div>
+
+    <div id="con">
+      <div id="log"></div>
+      <div id="ci">
+        <input id="inp" placeholder="/menu" autocomplete="off" autocapitalize="off">
+        <button onclick="run()">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal">
+    <div id="box">
+      <div id="mh"><span id="mt"></span><button onclick="cm()" style="padding:4px 10px">X</button></div>
+      <div id="mb"></div>
+    </div>
+  </div>
+
+  <div id="rot">Putar HP kamu ke mode miring (landscape) untuk bermain.</div>
+  <div id="toast"></div>
+  <script src="game.js"></script>
 </body>
 </html>
